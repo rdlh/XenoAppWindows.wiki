@@ -1,5 +1,7 @@
 ## Xeno App Windows new version
 
+**All of the following instructions have to be executed in the `NewVersion` folder.**
+
 ### Create the app
 
 Prerequisite:
