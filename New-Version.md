@@ -45,3 +45,5 @@ Clear the electron-windows-store config in case of error:
 ### Other useful links:
 * nativefier doc: https://github.com/jiahaog/nativefier
 * electron-windows-package doc: https://github.com/felixrieseberg/electron-windows-store
+
+All command parameters can be edited by changing the .bat installers variables values
