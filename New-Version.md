@@ -6,6 +6,7 @@
 
 Prerequisite:
 * nativefier => `npm install nativefier -g`
+* electron => `npm install electron -g`
 
 Then run `XenoNativefy.bat` and follow the end step instructions:<br/>
 Go in `XenoApp-win32-x64\resources\app\lib\mains.js` and add `_electron.app.setAppUserModelId("XenoApp")` at line 133<br/>
