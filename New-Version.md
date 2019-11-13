@@ -1,8 +1,17 @@
 ## Xeno App Windows new version
 
-**All of the following instructions have to be executed in the `NewVersion` folder.**
+### Important notes
+***
+
+* **All of the following instructions have to be executed in the `NewVersion` folder.**
+
+* **In order to create the windows package or the installer, you will have to set your environment variable to have access to the windows packaging tools, they should be located around:**
+  > C:\Program Files (x86)\Windows Kits\10\bin\{build version}\x64
+
+* **All command parameters can be edited by changing the .bat installers variables values**
 
 ### Create the app
+***
 
 Prerequisite:
 * nativefier => `npm install nativefier -g`
@@ -15,6 +24,7 @@ _(it should be under electronSquirrelStartup declaration)_
 This is to change the app name when notifications pop.
 
 ### Create the installer
+***
 
 Prerequisite:
 * **App created**
@@ -23,6 +33,7 @@ Prerequisite:
 Open the `XenoSetup.iss` file, build and run it, it will create the installer.
 
 ### Package the App for the Windows Store (.Appx)
+***
 
 Prerequisite:
 * **App created**
@@ -46,7 +57,7 @@ Clear the electron-windows-store config in case of error:
 * Remove the .electron-windows-store file in your profile folder
 
 ### Other useful links:
+***
+
 * nativefier doc: https://github.com/jiahaog/nativefier
 * electron-windows-package doc: https://github.com/felixrieseberg/electron-windows-store
-
-All command parameters can be edited by changing the .bat installers variables values
