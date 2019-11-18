@@ -41,7 +41,7 @@ Add a new SignTool and name it exactly Signtool, and the following associated co
 
 _(replace {PathTo} with your path to the folder)_
 
-Then just uncomment this line: `; SignTool=Signtool` and run
+Then just uncomment this line: `; SignTool=Signtool`, build and run
 
 ### Package the App for the Windows Store (.Appx)
 ***
