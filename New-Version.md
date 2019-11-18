@@ -17,7 +17,7 @@ Prerequisite:
 * nativefier => `npm install nativefier -g`
 * electron => `npm install electron -g`
 
-Then run `XenoNativefy.bat` and follow the end step instructions:<br/>
+Then run `XenoNativefy.bat` from a cmd and follow the end step instructions:<br/>
 Go in `XenoApp-win32-x64\resources\app\lib\mains.js` and add `_electron.app.setAppUserModelId("XenoApp")` at line 133<br/>
 _(it should be under electronSquirrelStartup declaration)_
 
@@ -53,7 +53,7 @@ Prerequisite:
 * [Desktop App Converter](https://www.microsoft.com/en-us/p/desktop-app-converter/9nblggh4skzw?activetab=pivot:overviewtab)
 * [Desktop App Converter base image](https://www.microsoft.com/en-us/software-download/dac)
 
-To create the windows store package, run `XenoInstall.bat`.
+To create the windows store package, run `XenoInstall.bat` from a cmd.
 
 If it's the first time you run it, you will be prompted for the following information:
 * Desktop App converter path (somewhere in C:\Program Files\WindowsApps\
