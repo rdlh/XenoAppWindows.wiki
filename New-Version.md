@@ -32,6 +32,17 @@ Prerequisite:
 
 Open the `XenoSetup.iss` file, build and run it, it will create the installer.
 
+**If you want to sign the installer and not have an unknown publisher:**
+
+Open the `XenoSetup.iss` file, go to `Tools`, then `Configure Sign Tools`
+
+Add a new SignTool and name it exactly Signtool, and the following associated command:
+`{PathTo}\XenoAppWindows\NewVersion\Certificate\signtool.exe sign /fd SHA256 /a /f {PathTo}\XenoAppWindows\NewVersion\Certificate\8D9F185A-3885-4A4D-82B6-4215CABDDBA7.pfx $f`
+
+_(replace {PathTo} with your path to the folder)_
+
+Then just uncomment this line: `; SignTool=Signtool` and run
+
 ### Package the App for the Windows Store (.Appx)
 ***
 
@@ -48,7 +59,7 @@ If it's the first time you run it, you will be prompted for the following inform
 * Desktop App converter path (somewhere in C:\Program Files\WindowsApps\
 * Desktop App converter base image path (C:\ProgramData\Microsoft\Windows\Images\{The build image you want})
 * Publisher => CN={Company name without spaces}
-* Dev certificate, leave this empty
+* Dev certificate, leave this empty (and select "None" when prompted for a password)
 * Windows Kit location (C:\Program Files (x86)\Windows Kits\10\bin\{build version}\x64)
 
 The paths aren't exact but they should look like that.
