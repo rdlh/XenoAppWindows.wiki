@@ -57,7 +57,7 @@ To create the windows store package, run `XenoInstall.bat` from a cmd.
 
 If it's the first time you run it, you will be prompted for the following information:
 * Desktop App converter path (somewhere in C:\Program Files\WindowsApps\
-* Desktop App converter base image path (C:\ProgramData\Microsoft\Windows\Images\{The build image you want})
+* Desktop App converter base image path (C:\ProgramData\Microsoft\Windows\Images\\{The build image you want})
 * Publisher => CN=8D9F185A-3885-4A4D-82B6-4215CABDDBA7
 * Dev certificate => leave this empty, and when prompted for password select `None`
 * Windows Kit location (C:\Program Files (x86)\Windows Kits\10\bin\{build version}\x64)
